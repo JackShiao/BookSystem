@@ -1,0 +1,14 @@
+# IDE
+.vscode/
+.idea/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# backend
+backend/booksystem/target/
+
+# OS
+.DS_Store
+Thumbs.db
