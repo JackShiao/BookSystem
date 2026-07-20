@@ -12,3 +12,6 @@ backend/booksystem/target/
 # OS
 .DS_Store
 Thumbs.db
+
+# TEST
+test/
